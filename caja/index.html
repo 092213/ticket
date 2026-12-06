@@ -330,7 +330,7 @@ function enlaceTicket(v){
   var m=(v.pago==="Bizum"?"b":"e"), p=v.lineas[0].p;
   var q="?n="+v.n+"&c="+c+"&p="+p+"&t="+v.fecha+"&m="+m.toUpperCase();
   /* para 1 a 10 libros a 16 € hay una imagen del ticket preparada: WhatsApp la enseña grande en el chat */
-  if(v.lineas.length===1 && p===16 && c>=1 && c<=10) return PAGINA_TICKET+"t/"+c+m+"/?v=5";
+  if(v.lineas.length===1 && p===16 && c>=1 && c<=10) return PAGINA_TICKET+"t/"+c+m+"/?v=6";
   return PAGINA_TICKET+q;
 }
 function mensajeCliente(v){
